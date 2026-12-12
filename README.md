@@ -1,4 +1,6 @@
-<img src="./assets/banner-moss.png" alt="Akshit Tiwari" width="600" />
+<a href="https://akshittiwari.me">
+  <img src="./assets/banner-moss.png" alt="Akshit Tiwari" width="600" />
+</a>
 
 Hi, I'm Akshit. I co-founded [ZeroCarbon](https://zerocarbon.org.in) and lead its backend, which helps Indian manufacturers and exporters account for their carbon emissions.
 
