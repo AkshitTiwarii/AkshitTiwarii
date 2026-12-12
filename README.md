@@ -1,93 +1,11 @@
-<div align="center">
+<img src="./assets/banner-moss.png" alt="Akshit Tiwari" width="600" />
 
-<p><code>AKSHIT TIWARI // TECHNICAL FOUNDER & BUILDER</code></p>
+Hi, I'm Akshit. I co-founded [ZeroCarbon](https://zerocarbon.org.in), where I lead the backend that helps Indian manufacturers and exporters account for their carbon emissions.
 
-# code with intent. build for impact.
+In the hours around that I make small open-source tools and give them away. [Doodlekit](https://www.npmjs.com/package/@akshittiwari/doodlekit) is a library of hand-drawn stickers for the web, [Mantle](https://github.com/AkshitTiwarii/mantle) themes Claude Code and your terminal, and [Countersign](https://github.com/AkshitTiwarii/countersign) stops AI agents before they do something they cannot take back.
 
-> *Automating climate compliance, engineering developer tooling, and shipping high-integrity software.*
+Most of my work is Java and Spring Boot, with TypeScript for the parts people can see.
 
-<br/>
+[ZeroCarbon](https://zerocarbon.org.in) · [LinkedIn](https://linkedin.com/in/akshittiwarii) · [X](https://x.com/akshittiwarii) · [Email](mailto:akshittiwarii@gmail.com)
 
-<!-- QUICK ACTION LINKS -->
-<p align="center">
-  <a href="https://zerocarbon.org.in" target="_blank">
-    <img src="https://img.shields.io/badge/FOUNDATION-ZeroCarbon.org.in-111111?style=for-the-badge&logo=leaf&logoColor=00FF66&labelColor=161616" height="40"/>
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/akshittiwarii" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-Akshit%20Tiwari-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161616" height="40"/>
-  </a>
-  &nbsp;
-  <a href="mailto:akshittiwarii@gmail.com">
-    <img src="https://img.shields.io/badge/CONTACT-Email%20Me-111111?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161616" height="40"/>
-  </a>
-</p>
-
-<br/>
-
-<!-- STATUS & AFFILIATIONS GRID -->
-<table align="center" border="0" style="border-collapse: collapse;">
-  <tr>
-    <td width="230" align="center" valign="top">
-      <sub style="color: #888; font-size: 10px; letter-spacing: 1.5px;">VENTURE</sub><br/>
-      <b style="font-size: 14px;">ZeroCarbon Tech</b><br/>
-      <sub style="color: #666;">Automated GHG & ESG Accounting</sub>
-    </td>
-    <td width="230" align="center" valign="top">
-      <sub style="color: #888; font-size: 10px; letter-spacing: 1.5px;">COMMUNITY</sub><br/>
-      <b style="font-size: 14px;">Elite Coders</b><br/>
-      <sub style="color: #666;">ECSoC'26 Lead Dev</sub>
-    </td>
-    <td width="230" align="center" valign="top">
-      <sub style="color: #888; font-size: 10px; letter-spacing: 1.5px;">BUILDING</sub><br/>
-      <b style="font-size: 14px;">ZeroCarbon & Open-Source Platforms</b><br/>
-      <sub style="color: #666;">Dev Tools & Software </sub>
-    </td>
-  </tr>
-</table>
-
-<br/><br/>
-
-<!-- ORGANIZATIONS / AFFILIATIONS GALLERY -->
-<p>
-  <sub style="color: #888; font-family: monospace; letter-spacing: 2px;">ORGANIZATIONS & AFFILIATIONS</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ZeroCarbonTech" target="_blank">
-    <img src="https://img.shields.io/badge/ZeroCarbonTech-111111?style=flat-square&logo=github&logoColor=00FF66&labelColor=161616" height="28"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/AkshitTiwarii" target="_blank">
-    <img src="https://img.shields.io/badge/Elite%20Coders-111111?style=flat-square&logo=github&logoColor=ffffff&labelColor=161616" height="28"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/AkshitTiwarii" target="_blank">
-    <img src="https://img.shields.io/badge/GSSoC%2725-111111?style=flat-square&logo=github&logoColor=FF9900&labelColor=161616" height="28"/>
-  </a>
-</p>
-
-<br/><br/>
-
-<!-- WORKING TECH STACK -->
-<p>
-  <sub style="color: #888; font-family: monospace; letter-spacing: 2px;">CORE STACK</sub>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,maven,gradle,spring,nestjs,nextjs,redis,eclipse,ts,react,nodejs,kotlin,docker,postgres,git&theme=dark" height="42" />
-</p>
-
-<br/><br/>
-
-
-<p align="center">
-  <img src="github-metrics.svg" alt="GitHub Metrics" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73928744/182041587-527d010a-80d3-4b57-bd99-c2be13c1a516.png" />
-</p>
-
-
-
+<sub><i>Code with intent. Build for impact.</i></sub>
