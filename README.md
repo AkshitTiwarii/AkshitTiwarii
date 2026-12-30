@@ -1,11 +1,11 @@
-<a href="https://akshittiwari.cv">
-  <img src="./assets/banner-moss.png" alt="Akshit Tiwari" width="600" />
-</a>
+<p align="center">
+  <a href="https://github.com/AkshitTiwarii/open-source">
+    <img src="./assets/banner-moss.png" alt="Akshit Tiwari · Explore my open-source collection" width="600" />
+  </a>
+</p>
 
-Hi, I'm Akshit. I founded [ZeroCarbon](https://zerocarbon.org.in) and lead its backend, which helps Indian manufacturers and exporters account for their carbon emissions.
+<h2 align="center"><a href="https://github.com/AkshitTiwarii/open-source">Explore my open-source collection →</a></h2>
 
-I also build small open-source tools like [Doodlekit](https://www.npmjs.com/package/@akshittiwari/doodlekit), [Mantle](https://github.com/AkshitTiwarii/mantle) and [Countersign](https://github.com/AkshitTiwarii/countersign), mostly in JavaScript & TypeScript while I love Java and Spring Boot.
+I build web animations, JavaScript libraries and tools for coding agents. I keep them together in **[AkshitTiwarii/open-source](https://github.com/AkshitTiwarii/open-source)** so you can go from a live preview to working code.
 
-[akshittiwari.cv](https://akshittiwari.cv) · [LinkedIn](https://linkedin.com/in/akshittiwarii) · [X](https://x.com/akshittiwarii) · [Email](mailto:akshittiwari29@gmail.com)
-
-<sub><i>Code with intent. Build for impact.</i></sub>
+Pick an animation, copy its install command, or give your coding agent the setup prompt. Star the collection to find it again as I publish new work.
